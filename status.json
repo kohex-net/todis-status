@@ -1,6 +1,6 @@
 {
- "genere_a": "2026-12-04T10:42:05Z",
- "dernier_releve": "2026-12-04T10:40:20Z",
+ "genere_a": "2026-12-04T10:44:54Z",
+ "dernier_releve": "2026-12-04T10:44:48Z",
  "fuseau": "Europe/Paris",
  "jours": [
   "2026-11-20",
@@ -32,14 +32,12 @@
     "en": "Verification API, website and sign-up",
     "es": "API de verificación, sitio web y suscripción"
    },
-   "disponibilite": 0.999605,
+   "disponibilite": 0.999475,
    "etat": {
-    "statut": "panne",
-    "depuis": "2026-12-04T10:40:20Z",
-    "releve": "2026-12-04T10:40:20Z",
-    "sondes_en_echec": [
-     "registre"
-    ]
+    "statut": "operationnel",
+    "depuis": "2026-12-04T10:44:48Z",
+    "releve": "2026-12-04T10:44:48Z",
+    "sondes_en_echec": []
    },
    "jours": [
     {
@@ -157,8 +155,8 @@
     {
      "date": "2026-12-04",
      "statut": "panne",
-     "disponibilite": 0.988268,
-     "minutes_panne": 8,
+     "disponibilite": 0.98446,
+     "minutes_panne": 11,
      "couverture": 1.0,
      "sondes_en_echec": [
       "registre",
@@ -179,15 +177,12 @@
     "en": "Test environment on test trust registries",
     "es": "Entorno de pruebas con registros de prueba"
    },
-   "disponibilite": 0.999605,
+   "disponibilite": 0.999475,
    "etat": {
-    "statut": "panne",
-    "depuis": "2026-12-04T10:40:20Z",
-    "releve": "2026-12-04T10:40:20Z",
-    "sondes_en_echec": [
-     "accueil",
-     "registre"
-    ]
+    "statut": "operationnel",
+    "depuis": "2026-12-04T10:44:48Z",
+    "releve": "2026-12-04T10:44:48Z",
+    "sondes_en_echec": []
    },
    "jours": [
     {
@@ -305,8 +300,8 @@
     {
      "date": "2026-12-04",
      "statut": "panne",
-     "disponibilite": 0.988268,
-     "minutes_panne": 8,
+     "disponibilite": 0.98446,
+     "minutes_panne": 11,
      "couverture": 1.0,
      "sondes_en_echec": [
       "accueil",
