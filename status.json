@@ -1,6 +1,6 @@
 {
- "genere_a": "2026-12-05T15:00:26Z",
- "dernier_releve": "2026-12-05T15:00:22Z",
+ "genere_a": "2026-12-05T15:05:15Z",
+ "dernier_releve": "2026-12-05T15:05:11Z",
  "fuseau": "Europe/Paris",
  "jours": [
   "2026-11-21",
@@ -36,7 +36,7 @@
    "etat": {
     "statut": "operationnel",
     "depuis": "2026-12-04T10:44:48Z",
-    "releve": "2026-12-05T15:00:22Z",
+    "releve": "2026-12-05T15:05:11Z",
     "sondes_en_echec": []
    },
    "jours": [
@@ -181,7 +181,7 @@
    "etat": {
     "statut": "operationnel",
     "depuis": "2026-12-04T10:44:48Z",
-    "releve": "2026-12-05T15:00:22Z",
+    "releve": "2026-12-05T15:05:11Z",
     "sondes_en_echec": []
    },
    "jours": [
