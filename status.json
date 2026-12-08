@@ -1,6 +1,6 @@
 {
- "genere_a": "2026-12-08T17:05:27Z",
- "dernier_releve": "2026-12-08T17:05:23Z",
+ "genere_a": "2026-12-08T17:10:24Z",
+ "dernier_releve": "2026-12-08T17:10:19Z",
  "fuseau": "Europe/Paris",
  "jours": [
   "2026-11-24",
@@ -32,11 +32,11 @@
     "en": "Verification API, website and sign-up",
     "es": "API de verificación, sitio web y suscripción"
    },
-   "disponibilite": 0.999484,
+   "disponibilite": 0.999485,
    "etat": {
     "statut": "operationnel",
     "depuis": "2026-12-04T10:44:48Z",
-    "releve": "2026-12-08T17:05:23Z",
+    "releve": "2026-12-08T17:10:19Z",
     "sondes_en_echec": []
    },
    "jours": [
@@ -177,11 +177,11 @@
     "en": "Test environment on test trust registries",
     "es": "Entorno de pruebas con registros de prueba"
    },
-   "disponibilite": 0.999484,
+   "disponibilite": 0.999485,
    "etat": {
     "statut": "operationnel",
     "depuis": "2026-12-04T10:44:48Z",
-    "releve": "2026-12-08T17:05:23Z",
+    "releve": "2026-12-08T17:10:19Z",
     "sondes_en_echec": []
    },
    "jours": [
