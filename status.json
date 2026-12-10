@@ -1,9 +1,8 @@
 {
- "genere_a": "2026-12-10T22:58:27Z",
- "dernier_releve": "2026-12-10T22:58:22Z",
+ "genere_a": "2026-12-10T23:00:30Z",
+ "dernier_releve": "2026-12-10T23:00:25Z",
  "fuseau": "Europe/Paris",
  "jours": [
-  "2026-11-26",
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
@@ -17,7 +16,8 @@
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "plateformes": [
   {
@@ -32,22 +32,14 @@
     "en": "Verification API, website and sign-up",
     "es": "API de verificación, sitio web y suscripción"
    },
-   "disponibilite": 0.999493,
+   "disponibilite": 0.999457,
    "etat": {
     "statut": "operationnel",
     "depuis": "2026-12-04T10:44:48Z",
-    "releve": "2026-12-10T22:58:22Z",
+    "releve": "2026-12-10T23:00:25Z",
     "sondes_en_echec": []
    },
    "jours": [
-    {
-     "date": "2026-11-26",
-     "statut": "operationnel",
-     "disponibilite": 1.0,
-     "minutes_panne": 0,
-     "couverture": 1.0,
-     "sondes_en_echec": []
-    },
     {
      "date": "2026-11-27",
      "statut": "operationnel",
@@ -162,6 +154,14 @@
      "minutes_panne": 0,
      "couverture": 1.0,
      "sondes_en_echec": []
+    },
+    {
+     "date": "2026-12-11",
+     "statut": "inconnu",
+     "disponibilite": 1.0,
+     "minutes_panne": 0,
+     "couverture": 0.083,
+     "sondes_en_echec": []
     }
    ]
   },
@@ -177,22 +177,14 @@
     "en": "Test environment on test trust registries",
     "es": "Entorno de pruebas con registros de prueba"
    },
-   "disponibilite": 0.999493,
+   "disponibilite": 0.999457,
    "etat": {
     "statut": "operationnel",
     "depuis": "2026-12-04T10:44:48Z",
-    "releve": "2026-12-10T22:58:22Z",
+    "releve": "2026-12-10T23:00:25Z",
     "sondes_en_echec": []
    },
    "jours": [
-    {
-     "date": "2026-11-26",
-     "statut": "operationnel",
-     "disponibilite": 1.0,
-     "minutes_panne": 0,
-     "couverture": 1.0,
-     "sondes_en_echec": []
-    },
     {
      "date": "2026-11-27",
      "statut": "operationnel",
@@ -306,6 +298,14 @@
      "disponibilite": 1.0,
      "minutes_panne": 0,
      "couverture": 1.0,
+     "sondes_en_echec": []
+    },
+    {
+     "date": "2026-12-11",
+     "statut": "inconnu",
+     "disponibilite": 1.0,
+     "minutes_panne": 0,
+     "couverture": 0.083,
      "sondes_en_echec": []
     }
    ]
