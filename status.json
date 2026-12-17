@@ -1,6 +1,6 @@
 {
- "genere_a": "2026-12-17T23:00:34Z",
- "dernier_releve": "2026-12-17T23:00:29Z",
+ "genere_a": "2026-12-17T23:05:18Z",
+ "dernier_releve": "2026-12-17T23:05:13Z",
  "fuseau": "Europe/Paris",
  "jours": [
   "2026-12-04",
@@ -36,7 +36,7 @@
    "etat": {
     "statut": "operationnel",
     "depuis": "2026-12-04T10:44:48Z",
-    "releve": "2026-12-17T23:00:29Z",
+    "releve": "2026-12-17T23:05:13Z",
     "sondes_en_echec": []
    },
    "jours": [
@@ -157,10 +157,10 @@
     },
     {
      "date": "2026-12-18",
-     "statut": "inconnu",
+     "statut": "operationnel",
      "disponibilite": 1.0,
      "minutes_panne": 0,
-     "couverture": 0.083,
+     "couverture": 0.909,
      "sondes_en_echec": []
     }
    ]
@@ -181,7 +181,7 @@
    "etat": {
     "statut": "operationnel",
     "depuis": "2026-12-04T10:44:48Z",
-    "releve": "2026-12-17T23:00:29Z",
+    "releve": "2026-12-17T23:05:13Z",
     "sondes_en_echec": []
    },
    "jours": [
@@ -302,10 +302,10 @@
     },
     {
      "date": "2026-12-18",
-     "statut": "inconnu",
+     "statut": "operationnel",
      "disponibilite": 1.0,
      "minutes_panne": 0,
-     "couverture": 0.083,
+     "couverture": 0.909,
      "sondes_en_echec": []
     }
    ]
