@@ -1,9 +1,8 @@
 {
- "genere_a": "2027-01-01T22:55:32Z",
- "dernier_releve": "2027-01-01T22:55:28Z",
+ "genere_a": "2027-01-01T23:00:32Z",
+ "dernier_releve": "2027-01-01T23:00:26Z",
  "fuseau": "Europe/Paris",
  "jours": [
-  "2026-12-18",
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
@@ -17,7 +16,8 @@
   "2026-12-29",
   "2026-12-30",
   "2026-12-31",
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ],
  "plateformes": [
   {
@@ -35,19 +35,11 @@
    "disponibilite": 1.0,
    "etat": {
     "statut": "operationnel",
-    "depuis": "2026-12-17T00:00:35Z",
-    "releve": "2027-01-01T22:55:28Z",
+    "depuis": "2026-12-18T00:00:59Z",
+    "releve": "2027-01-01T23:00:26Z",
     "sondes_en_echec": []
    },
    "jours": [
-    {
-     "date": "2026-12-18",
-     "statut": "operationnel",
-     "disponibilite": 1.0,
-     "minutes_panne": 0,
-     "couverture": 1.0,
-     "sondes_en_echec": []
-    },
     {
      "date": "2026-12-19",
      "statut": "operationnel",
@@ -158,6 +150,14 @@
      "disponibilite": 1.0,
      "minutes_panne": 0,
      "couverture": 1.0,
+     "sondes_en_echec": []
+    },
+    {
+     "date": "2027-01-02",
+     "statut": "inconnu",
+     "disponibilite": 1.0,
+     "minutes_panne": 0,
+     "couverture": 0.1,
      "sondes_en_echec": []
     }
    ]
@@ -177,19 +177,11 @@
    "disponibilite": 1.0,
    "etat": {
     "statut": "operationnel",
-    "depuis": "2026-12-17T00:00:35Z",
-    "releve": "2027-01-01T22:55:28Z",
+    "depuis": "2026-12-18T00:00:59Z",
+    "releve": "2027-01-01T23:00:26Z",
     "sondes_en_echec": []
    },
    "jours": [
-    {
-     "date": "2026-12-18",
-     "statut": "operationnel",
-     "disponibilite": 1.0,
-     "minutes_panne": 0,
-     "couverture": 1.0,
-     "sondes_en_echec": []
-    },
     {
      "date": "2026-12-19",
      "statut": "operationnel",
@@ -300,6 +292,14 @@
      "disponibilite": 1.0,
      "minutes_panne": 0,
      "couverture": 1.0,
+     "sondes_en_echec": []
+    },
+    {
+     "date": "2027-01-02",
+     "statut": "inconnu",
+     "disponibilite": 1.0,
+     "minutes_panne": 0,
+     "couverture": 0.1,
      "sondes_en_echec": []
     }
    ]
