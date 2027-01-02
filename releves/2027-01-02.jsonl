@@ -212,3 +212,4 @@
 {"plateformes": {"integration": {"echecs": [], "ok": true}, "production": {"echecs": [], "ok": true}}, "t": "2027-01-02T10:20:30Z", "temoin": true}
 {"plateformes": {"integration": {"echecs": [], "ok": true}, "production": {"echecs": [], "ok": true}}, "t": "2027-01-02T10:21:40Z", "temoin": true}
 {"plateformes": {"integration": {"echecs": [], "ok": true}, "production": {"echecs": [], "ok": true}}, "t": "2027-01-02T10:25:11Z", "temoin": true}
+{"plateformes": {"integration": {"echecs": [], "ok": true}, "production": {"echecs": [], "ok": true}}, "t": "2027-01-02T10:26:46Z", "temoin": true}
